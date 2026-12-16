@@ -89,6 +89,11 @@ public class HomePages extends basetest {
 		String actual = driver.getTitle();
 		Assert.assertEquals(actual, expected, "Page tile doesn't match");
 	}
-
+	
+	@When("click on each link")
+	public void click_on_each_link() {
+		homepage.SocialLinks();
+	}
+	
 }
 

@@ -21,7 +21,7 @@ public class DriverManager {
 			System.getProperty("user.dir") + "\\src\\test\\java\\Resources\\configpom.properties");
 			prop.load(ip);
 			if(browser.equalsIgnoreCase("Chrome")) {
-				System.setProperty("webdriver.chrome.driver", "C:\\Users\\Admin\\Downloads\\selenium\\Chrome155\\chromedriver-win64\\chromedriver.exe");
+				System.setProperty("webdriver.chrome.driver", "C:\\Users\\Admin\\Downloads\\selenium\\Chrome160\\chromedriver-win64\\chromedriver.exe");
 				tldriver.set(new ChromeDriver());
 			}
 			String browserName = prop.getProperty("browser");

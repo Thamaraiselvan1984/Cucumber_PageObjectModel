@@ -26,3 +26,7 @@ Then user could be able to land in the Health page
 Scenario: To verfity the tech link
 When user clicked on Tech link
 Then user could be able to land in the Tech page
+
+Scenario: To Verify the SocialMedia Link
+When click on each link
+
